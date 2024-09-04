@@ -50,6 +50,7 @@ print (tulos)
 2 * 8 = 16
 * Jos taas muuttujissa on luvut 277 ja 111, ohjelman tulostus on seuraava:
 277 * 111 = 30747
+* Jos tämä on liian helppo tehtävä, voit muokata sitä niin että ohjelma kysyy luvut käyttäjältä.
 
 
 
