@@ -32,9 +32,6 @@ komento str auttaa tässä, kokeile itse!
 ## 7. Tehtävä
 int jaettava = 3
 int jakaja = 2
-
-
-***
 tulos = jaettava / jakaja * 1.0
 print (tulos)
  
