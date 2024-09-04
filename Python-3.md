@@ -29,12 +29,14 @@ print (Aika hauskaa: " + merkkijono)
 ei onnistu sillä merkkijono on nyt kokonaislukutyyppinen.
 komento str auttaa tässä, kokeile itse!
 
-## 7. tehtävä
+## 7. Tehtävä
 int jaettava = 3
 int jakaja = 2
-•
+
+
+***
 tulos = jaettava / jakaja * 1.0
-printtulos
+print (tulos)
  
 (vinkki: Pythonissa ei tarvitse muuttujan alustuksessa käyttää muuttujan tyyppimäärittelyä kuten Javassa (tässä tapauksessa int))
 
