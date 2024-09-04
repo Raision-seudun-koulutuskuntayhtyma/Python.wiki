@@ -25,7 +25,7 @@ abcdefghijklmnopqrstuvwxyzåäö
 * merkkijono = "tsuppadui!"
 * print ("Aika hauskaa: " + merkkijono)
 * merkkijono = 42
-* print (Aika hauskaa: " + merkkijono)
+* print ("Aika hauskaa: " + merkkijono)
 * ei onnistu sillä merkkijono on nyt kokonaislukutyyppinen.
 * komento str auttaa tässä, kokeile itse!
 
