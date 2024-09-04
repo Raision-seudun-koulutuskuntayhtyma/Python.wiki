@@ -16,7 +16,7 @@ Luo muuttuja nimeltä merkkijono. Käytä muuttujaa ja tee ohjelma, jonka tulost
 Ohjelman tulostus voi olla seuraava:
 Oskari Opiskelija
  
-5. Aakkoset
+## 5. Aakkoset
 Tee ohjelma, joka tulostaa kaikki aakkoset.
 Ohjelman tulostuksen tulee olla seuraava:
 abcdefghijklmnopqrstuvwxyzåäö
