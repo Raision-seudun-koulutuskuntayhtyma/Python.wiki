@@ -13,6 +13,13 @@ Tehtävä 3.
 merkkijono = ("Tässäpä tämä taas!”)
 print (merkkijono)
 
-![image](https://github.com/user-attachments/assets/322a31bf-7717-441f-af69-457b94b7fd26)
+4. Tee ohjelma, joka tulostaa nimesi.
+Ohjelman tulostus voi olla seuraava:
+Oskari Opiskelija
+ 
+5. Aakkoset
+Tee ohjelma, joka tulostaa kaikki aakkoset.
+Ohjelman tulostuksen tulee olla seuraava:
+abcdefghijklmnopqrstuvwxyzåäö
 
 
