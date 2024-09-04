@@ -44,5 +44,12 @@ print (tulos)
 * Jos taas muuttujissa on luvut 73457 ja 12888, ohjelman tulostus on seuraava:
 73457 + 12888 = 86345
 
+## 9. Tehtävä
+* Tee edellistä ohjelmaa vastaava ohjelma, joka laskee kertolaskun.
+* Esimerkiksi jos muuttujissa on luvut 2 ja 8, ohjelman tulostus on seuraava:
+2 * 8 = 16
+* Jos taas muuttujissa on luvut 277 ja 111, ohjelman tulostus on seuraava:
+277 * 111 = 30747
+
 
 
