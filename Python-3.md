@@ -1,18 +1,18 @@
 
-Python 3
-1. Tehtävä
+# Python 3
+## 1. Tehtävä
  Hei Maailma!
 Tee ohjelma, jonka tulostus on seuraava:
 Hei Maailma!
 
-2. Python
+## 2. Python
 Tee ohjelma, jonka tulostus on seuraava:
 ![image](https://github.com/user-attachments/assets/42ae6840-c902-49f5-834b-e18efc29692f)
 
-3. Tehtävä
+## 3. Tehtävä
 Luo muuttuja nimeltä merkkijono. Tee ohjelma, jonka tulostus on: Tässäpä tämä taas!
 
-4. Tee ohjelma, joka tulostaa nimesi.
+## 4. Tee ohjelma, joka tulostaa nimesi.
 Ohjelman tulostus voi olla seuraava:
 Oskari Opiskelija
  
