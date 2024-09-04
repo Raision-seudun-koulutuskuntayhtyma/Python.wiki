@@ -13,3 +13,6 @@ Tehtävä 3.
 merkkijono = ("Tässäpä tämä taas!”)
 print (merkkijono)
 
+![image](https://github.com/user-attachments/assets/322a31bf-7717-441f-af69-457b94b7fd26)
+
+
