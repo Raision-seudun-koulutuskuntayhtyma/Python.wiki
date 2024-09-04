@@ -37,5 +37,12 @@ print (tulos)
  
 (vinkki: Pythonissa ei tarvitse muuttujan alustuksessa käyttää muuttujan tyyppimäärittelyä kuten Javassa (tässä tapauksessa int))
 
+## 8. tehtävä
+•Tee ohjelma, jonka avulla voidaan laskea kahden luvun summa. Ohjelman alussa määritellään kaksi muuttujaa, jotka sisältävät summattavat luvut. Voit tarvittaessa käyttää myös muita muuttujia.
+•Esimerkiksi jos muuttujissa on luvut 5 ja 4, ohjelman tulostus on seuraava:
+5 + 4 = 9
+•Jos taas muuttujissa on luvut 73457 ja 12888, ohjelman tulostus on seuraava:
+73457 + 12888 = 86345
+
 
 
