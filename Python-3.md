@@ -135,6 +135,19 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Salasana on oikein!
 * Salainen tieto: ...
 
+## Tehtävä 18. Iän tarkistus
+* Tee ohjelma, joka kysyy käyttäjän iän ja tarkistaa, että se on mahdollinen (ainakin 0 ja korkeintaan 120).
+
+* Kuinka vanha olet? 10
+* OK
+* Kuinka vanha olet? 55
+* OK
+* Kuinka vanha olet? -3
+* Mahdotonta!
+* Kuinka vanha olet? 150
+* Mahdotonta!
+
+
 
 
 
