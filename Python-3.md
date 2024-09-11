@@ -122,6 +122,20 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna toinen luku: 5
 * Luvut ovat yhtä suuret!
 
+## Tehtävä 17. Salasana
+* Tee ohjelma, joka kysyy käyttäjältä salasanan. Jos salasana on oikea, ohjelma tulostaa salaisen tiedon.
+
+* Valitse itse sopiva salasana ja salainen tieto.
+
+* Anna salasana: kissa
+* Salasana on väärin!
+* Anna salasana: tappara
+* Salasana on väärin! 
+* Anna salasana: ohpe
+* Salasana on oikein!
+* Salainen tieto: ...
+
+
 
 
 
