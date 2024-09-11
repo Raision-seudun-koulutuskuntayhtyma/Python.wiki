@@ -108,7 +108,7 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * -2
 * Luku ei ole positiivinen.
 
-## Tehtävä 15. 
+## Tehtävä 16. 
 
 * Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niistä suuremman. Jos luvut ovat yhtä suuret, ohjelma huomaa myös tämän.
 
