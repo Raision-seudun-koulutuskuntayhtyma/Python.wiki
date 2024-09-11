@@ -55,26 +55,26 @@ print (tulos)
 ## 10. Tehtävä
 Tee ohjelma, joka laskee, kuinka monta sekuntia on vuodessa. Voit olettaa, että vuodessa on 365 päivää (eli ei ole karkausvuosi).
  
-Ohjelman tulostus on seuraava:
-Vuodessa on X sekuntia.
-X:n kohdalle tulee ohjelmasi laskema tulos.
+* Ohjelman tulostus on seuraava:
+* Vuodessa on X sekuntia.
+* X:n kohdalle tulee ohjelmasi laskema tulos.
 
 ## Tehtävä 11.
 Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
  
-Anna ensimmäinen luku: 6
-Anna toinen luku: 2
+* Anna ensimmäinen luku: 6
+* Anna toinen luku: 2
  
-Lukujen summa: 8
-Esimerkissä punainen väri tarkoittaa käyttäjän kirjoittamaa tekstiä.
+* Lukujen summa: 8
+* Esimerkissä punainen väri tarkoittaa käyttäjän kirjoittamaa tekstiä.
 
 ## Tehtävä 12.
-Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden osamäärän. Varmista, että 3 / 2 = 1.5.
- 
-Anna ensimmäinen luku: 3
-Anna toinen luku: 2
-•
-Jakolasku: 3 / 2 = 1.5
+* Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden osamäärän. Varmista, että 3 / 2 = 1.5.
+
+* Anna ensimmäinen luku: 3
+* Anna toinen luku: 2
+
+* Jakolasku: 3 / 2 = 1.5
 
 
 
