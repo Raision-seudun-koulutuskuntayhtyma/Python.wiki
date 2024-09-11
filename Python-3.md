@@ -76,5 +76,56 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 
 * Jakolasku: 3 / 2 = 1.5
 
+## Tehtävä 13.
+* Tee ohjelma, joka kysyy kahden käyttäjän nimet ja iät. Tämän jälkeen ohjelma tulostaa henkilöiden ikien summan.
+
+* Kerro nimi: Matti
+* Kerro ikä: 14
+
+* Kerro nimi: Arto
+* Kerro ikä: 12
+
+* Matti ja Arto ovat yhteensä 26 vuotta vanhoja.
+
+## Tehtävä 14. 
+* Tee ohjelma, joka kysyy käyttäjältä kolme lukua ja tulostaa niiden keskiarvon.
+
+* Anna kolme lukua:
+* 5
+* 2
+* 3
+
+* Lukujen 5, 2 ja 3 keskiarvo on 3.3333333333333335
+* Liukulukujen kanssa tapahtuu usein pyöristysvirheitä, niin myös tässä esimerkissä. Lukujen keskiarvo on 3,333333..., mutta ohjelmassa loppuun ilmestyy numero 5.
+
+## Tehtävä 15. 
+
+* Tee ohjelma, joka kysyy käyttäjältä luvun ja kertoo, onko se positiivinen (eli suurempi kuin nolla).
+* Anna luku: 
+* 5
+* Luku on positiivinen.
+* Anna luku: 
+* -2
+* Luku ei ole positiivinen.
+
+## Tehtävä 15. 
+
+* Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niistä suuremman. Jos luvut ovat yhtä suuret, ohjelma huomaa myös tämän.
+
+* Esimerkkitulostuksia:
+
+* Anna ensimmäinen luku: 5
+* Anna toinen luku: 3
+* Suurempi luku: 5
+
+* Anna ensimmäinen luku: 5
+* Anna toinen luku: 5
+* Luvut ovat yhtä suuret!
+
+
+
+
+
+
 
 
