@@ -147,19 +147,25 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Kuinka vanha olet? 150
 * Mahdotonta!
 
-![image](https://github.com/user-attachments/assets/0e7bdd6a-7dee-40e0-8905-e8e8cb0e2899)
-![image](https://github.com/user-attachments/assets/98c3b6b7-9e31-43f3-ba3e-bbbb7810154c)
-![image](https://github.com/user-attachments/assets/6eb1b313-b8fa-4803-93fa-767def102924)
-Huomioi, että luku kysytään käyttäjältä eri tavalla kuin merkkijono.
-Laskin osa 2
-Nyt meillä on muuttujiin tallennettuina kaksi lukua lukuina sekä laskutoimitus merkkijonona . Seuraavaksi tarvitsemme ehdollisuutta, tavoitteena 
-tunnistaa  eri laskutoimitukset ja laskea lopputulos tunnistetun laskutoimituksen perusteella. Vinkkinä kannattaa katsoa kohtaa ["Monta ](https://linkki.github.io/python2017/perusasiat.html)[else](https://linkki.github.io/python2017/perusasiat.html)[ -lohkoa" ](https://linkki.github.io/python2017/perusasiat.html)sekä 
-seuraavaa kuvaa:
-![image](https://github.com/user-attachments/assets/95a40cbf-3d50-4c94-8897-e4d9004e412e)
+## Laskin
+* Laskin osa 1
+* Laskinohjelman alussa tulee kysyä käyttäjältä kaksi lukua, tallentaa ne muuttujiin, sekä kysyä laskutoimitus merkkijonona ja tallentaa se muuttujaan. 
+* Lukujen ja laskutoimituksen tulee näyttää seuraavalta ohjelmaa suoritettaessa:
+* Anna enimmäinen luku: 1
+* Anna toinen luku: 2
+* Anna laskutoimitus joukosta +, -, * ja /: +
+* Huomioi, että luku kysytään käyttäjältä eri tavalla kuin merkkijono.
+* Laskin osa 2
+* Nyt meillä on muuttujiin tallennettuina kaksi lukua lukuina sekä laskutoimitus merkkijonona . Seuraavaksi tarvitsemme ehdollisuutta, tavoitteena 
+* tunnistaa  eri laskutoimitukset ja laskea lopputulos tunnistetun laskutoimituksen perusteella. 
+* if muuttuja == "+":
+* print ("Muuttuja oli +")
+* Sinun täytyy siis toteuttaa ehdollisuus tunnistamaan eri laskutoimitukset, ja tulostaa laskutoimituksen lopputulos jokaisessa lohkossa erikseen, riippuen laskutoimituksesta. 
+* Testaa että ohjelmasi toimii seuraavanlaisesti (jokaisella laskutoimituksella oikea tulos)
+* Anna ensimmäinen luku:1
+* Anna toinen luku: 3
+* Anna laskutoimitus joukosta +, -, * ja /: +
 
-![image](https://github.com/user-attachments/assets/75cb3a37-f91e-42b4-b9af-d634ea54638b)
-
-![image](https://github.com/user-attachments/assets/95a9730e-9a55-41b7-a4e3-3d71a1e9aaa5)
 
 
 
