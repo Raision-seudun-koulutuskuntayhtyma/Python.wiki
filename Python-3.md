@@ -148,14 +148,14 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Mahdotonta!
 
 ## Laskin
-* Laskin osa 1
+### Laskin osa 1
 * Laskinohjelman alussa tulee kysyä käyttäjältä kaksi lukua, tallentaa ne muuttujiin, sekä kysyä laskutoimitus merkkijonona ja tallentaa se muuttujaan. 
 * Lukujen ja laskutoimituksen tulee näyttää seuraavalta ohjelmaa suoritettaessa:
 * Anna enimmäinen luku: 1
 * Anna toinen luku: 2
 * Anna laskutoimitus joukosta +, -, * ja /: +
 * Huomioi, että luku kysytään käyttäjältä eri tavalla kuin merkkijono.
-* Laskin osa 2
+### Laskin osa 2
 * Nyt meillä on muuttujiin tallennettuina kaksi lukua lukuina sekä laskutoimitus merkkijonona . Seuraavaksi tarvitsemme ehdollisuutta, tavoitteena 
 * tunnistaa  eri laskutoimitukset ja laskea lopputulos tunnistetun laskutoimituksen perusteella. 
 * if muuttuja == "+":
