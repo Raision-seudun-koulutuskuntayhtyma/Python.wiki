@@ -184,7 +184,7 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * print(keskiarvo(lista)) 
 * 4.8 
 
-
+# Alijonon etsiminen
 ![image](https://github.com/user-attachments/assets/0049af49-162a-4f53-b4d2-eea3b9968337)
 
 
