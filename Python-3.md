@@ -176,6 +176,13 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna luku: 0 
 * Listasi on: [2, -4, 3] 
 
+# TEHTÄVÄ 2 
+* Kirjoita aliohjelma keskiarvo(lista), joka saa parametrikseen lukuja sisältävän listan ja 
+* palauttaa listassa olevien lukujen keskiarvon. 
+* lista = [9, 8, 3, 1, 6, 3, 7, 3, 5, 3] 
+* print(keskiarvo(lista)) 
+* 4.8 
+
 # Kirjoita funktio arvoRyhma(opiskelijat, koko), 
 * joka saa parametrikseen listan opiskelijoiden nimiä ja arpoo niistä halutun kokoisen ryhmän. 
 * Sama opiskelija ei tietenkään voi olla ryhmässä kahteen kertaan. 
