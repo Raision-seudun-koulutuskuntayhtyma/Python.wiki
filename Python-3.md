@@ -187,6 +187,10 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 # Alijonon etsiminen
 ![image](https://github.com/user-attachments/assets/0049af49-162a-4f53-b4d2-eea3b9968337)
 
+# Silmukat
+
+![image](https://github.com/user-attachments/assets/7371dcf8-f723-46a8-af4c-e1a499215141)
+
 
 # Kirjoita funktio arvoRyhma(opiskelijat, koko), 
 * joka saa parametrikseen listan opiskelijoiden nimiä ja arpoo niistä halutun kokoisen ryhmän. 
