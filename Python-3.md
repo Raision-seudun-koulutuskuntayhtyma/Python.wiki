@@ -183,6 +183,8 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * lista = [9, 8, 3, 1, 6, 3, 7, 3, 5, 3] 
 * print(keskiarvo(lista)) 
 * 4.8 
+![image](https://github.com/user-attachments/assets/0049af49-162a-4f53-b4d2-eea3b9968337)
+
 
 # Kirjoita funktio arvoRyhma(opiskelijat, koko), 
 * joka saa parametrikseen listan opiskelijoiden nimiä ja arpoo niistä halutun kokoisen ryhmän. 
