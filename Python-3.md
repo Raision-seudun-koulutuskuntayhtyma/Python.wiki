@@ -166,6 +166,16 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna toinen luku: 3
 * Anna laskutoimitus joukosta +, -, * ja /: +
 
+# Listat
+* TEHTÄVÄ 1 
+* Kirjoita ohjelma, joka kysyy käyttäjältä lukuja ja tallentaa ne yksitellen listaan. Kun käyttäjä syöttää 
+* nollan, ohjelma tulostaa listan ja suoritus päättyy. 
+* Anna luku: 2 
+* Anna luku: -4 
+* Anna luku: 3 
+* Anna luku: 0 
+* Listasi on: [2, -4, 3] 
+
 # Kirjoita funktio arvoRyhma(opiskelijat, koko), 
 * joka saa parametrikseen listan opiskelijoiden nimiä ja arpoo niistä halutun kokoisen ryhmän. 
 * Sama opiskelija ei tietenkään voi olla ryhmässä kahteen kertaan. 
