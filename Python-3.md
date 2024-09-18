@@ -176,6 +176,7 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna luku: 0 
 * Listasi on: [2, -4, 3] 
 
+
 * TEHTÄVÄ 2 
 * Kirjoita aliohjelma keskiarvo(lista), joka saa parametrikseen lukuja sisältävän listan ja 
 * palauttaa listassa olevien lukujen keskiarvon. 
