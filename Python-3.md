@@ -166,14 +166,16 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna toinen luku: 3
 * Anna laskutoimitus joukosta +, -, * ja /: +
 
-* Kirjoita funktio arvoRyhma(opiskelijat, koko), joka saa parametrikseen listan opiskelijoiden 
-* nimiä ja arpoo niistä halutun kokoisen ryhmän. Sama opiskelija ei tietenkään voi olla ryhmässä 
-* kahteen kertaan. Jos annettu koko on suurempi kuin listassa olevien opiskelijoiden määrä, 
-* funktion täytyy palauttaa tyhjä lista. Funktio ei saa muokata parametrina saamaansa listaa. 
+# Kirjoita funktio arvoRyhma(opiskelijat, koko), 
+* joka saa parametrikseen listan opiskelijoiden nimiä ja arpoo niistä halutun kokoisen ryhmän. 
+* Sama opiskelija ei tietenkään voi olla ryhmässä kahteen kertaan. 
+* Jos annettu koko on suurempi kuin listassa olevien opiskelijoiden määrä, funktion täytyy palauttaa tyhjä lista. 
+* Funktio ei saa muokata parametrina saamaansa listaa. 
 * nimet = ["Petra", "Eero", "Erkki", "Marika", "Marta", "Erno"]
 * print(arvoRyhma(nimet, 2)) # tulostaa esim. ["Petra", "Marta"]
 * VINKKI
-* Tehtävässä voi auttaa in-operaattori. Sillä voi testata, onko jokin alkio listassa.
+* Tehtävässä voi auttaa in-operaattori. 
+* Sillä voi testata, onko jokin alkio listassa.
 * luvut = [1, 2, 3, 4, 5]
 * print(1 in luvut) # tulostaa True
 * print(6 in luvut) # tulostaa False
