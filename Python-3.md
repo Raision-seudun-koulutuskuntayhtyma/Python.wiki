@@ -167,7 +167,7 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna laskutoimitus joukosta +, -, * ja /: +
 
 # Listat
-* TEHTÄVÄ 1 
+## TEHTÄVÄ 1 
 * Kirjoita ohjelma, joka kysyy käyttäjältä lukuja ja tallentaa ne yksitellen listaan. Kun käyttäjä syöttää 
 * nollan, ohjelma tulostaa listan ja suoritus päättyy. 
 * Anna luku: 2 
@@ -177,7 +177,7 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Listasi on: [2, -4, 3] 
 
 
-* TEHTÄVÄ 2 
+## TEHTÄVÄ 2 
 * Kirjoita aliohjelma keskiarvo(lista), joka saa parametrikseen lukuja sisältävän listan ja 
 * palauttaa listassa olevien lukujen keskiarvon. 
 * lista = [9, 8, 3, 1, 6, 3, 7, 3, 5, 3] 
