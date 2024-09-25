@@ -214,6 +214,10 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * Anna luku: 5 
 * Luku on lähempänä ylärajaa.
 
+## TEHTÄVÄ 5
+![image](https://github.com/user-attachments/assets/5686953d-fde8-4c34-8fff-663177f14397)
+
+
 
 
 
