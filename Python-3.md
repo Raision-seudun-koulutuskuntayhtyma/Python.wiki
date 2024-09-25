@@ -191,6 +191,17 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 
 ![image](https://github.com/user-attachments/assets/7371dcf8-f723-46a8-af4c-e1a499215141)
 
+## TEHTÄVÄ 2
+* Kirjoita ohjelma, joka kysyy käyttäjältä yhden luvun x ja tulostaa sen jälkeen ruudulle kaikki luvut -x ja x väliltä.
+* Anna luku: 3
+* -3
+* -2
+* -1
+* 0
+* 1
+* 2
+* 3
+
 
 # Kirjoita funktio arvoRyhma(opiskelijat, koko), 
 * joka saa parametrikseen listan opiskelijoiden nimiä ja arpoo niistä halutun kokoisen ryhmän. 
@@ -216,6 +227,8 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 
 ## TEHTÄVÄ 5
 ![image](https://github.com/user-attachments/assets/5686953d-fde8-4c34-8fff-663177f14397)
+
+
 
 
 
