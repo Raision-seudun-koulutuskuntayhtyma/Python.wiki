@@ -206,6 +206,14 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 * print(1 in luvut) # tulostaa True
 * print(6 in luvut) # tulostaa False
 
+# Ehtolauseet
+## TEHTÄVÄ 4 
+* Kirjoita ohjelma, joka pyytää käyttäjää syöttämään alarajan, ylärajan ja luvun ja kertoo, onko luku lähempänä ala- vai ylärajaa. 
+* Anna alaraja: 1 
+* Anna yläraja: 7 
+* Anna luku: 5 
+* Luku on lähempänä ylärajaa.
+
 
 
 
