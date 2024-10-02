@@ -245,6 +245,23 @@ TEHTÄVÄ 2
 * m = monista("moi", 3)
 * print(m) # tulostaa moimoimoi
 
+# Kirjastot
+* Kirjoita ohjelma, joka pyytää käyttäjää luettelemaan piin likiarvon merkki kerrallaan. Ohjelma pyytää arvausta ja tulostaa joko onnittelut ja seuraavan pyynnön tai tiedon siitä, että merkki oli väärin. 
+* Arvaa piin likiarvo merkki kerrallaan! 
+* Arvaa pii: 3 
+* Oikein! Arvaa seuraava! 
+* Arvaa pii: . 
+* Oikein! Arvaa seuraava! 
+* Arvaa pii: 1 
+* Oikein! Arvaa seuraava! 
+* Arvaa pii: 4 
+* Oikein! Arvaa seuraava! 
+* Arvaa pii: 1 
+* Oikein! Arvaa seuraava! 
+* Arvaa pii: 5 
+* Oikein! Arvaa seuraava! 
+* Arvaa pii: 3 
+* Väärin!
 
 
 
