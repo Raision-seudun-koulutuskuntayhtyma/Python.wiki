@@ -228,6 +228,18 @@ Tee ohjelma, joka kysyy käyttäjältä kaksi lukua ja tulostaa niiden summan.
 ## TEHTÄVÄ 5
 ![image](https://github.com/user-attachments/assets/5686953d-fde8-4c34-8fff-663177f14397)
 
+# Aliohjelmat
+TEHTÄVÄ 1
+* Kirjoita proseduuri huuda(lause), joka saa parametrikseen lauseen ja tulostaa sen ruudulle kokonaan isoilla kirjaimilla ja huutomerkillä varustettuna. Kysy pääohjelmassa käyttäjältä lause ja käydä aliohjelmaa huuda() annetulle lauseelle.
+* Anna lause: moikka
+* MOIKKA!
+* VINKKI
+* Metodi upper() muuttaa annetun merkkijonon kirjaimet isoiksi kirjaimiksi.
+* >>> mjono = ”Moi kaikki!”
+* >>> mjono2 = mjono.upper()
+* >>> print(mjono2)
+* MOI KAIKKI!
+
 
 
 
