@@ -246,6 +246,7 @@ TEHTÄVÄ 2
 * print(m) # tulostaa moimoimoi
 
 # Kirjastot
+## Tehtävä 4
 * Kirjoita ohjelma, joka pyytää käyttäjää luettelemaan piin likiarvon merkki kerrallaan. Ohjelma pyytää arvausta ja tulostaa joko onnittelut ja seuraavan pyynnön tai tiedon siitä, että merkki oli väärin. 
 * Arvaa piin likiarvo merkki kerrallaan! 
 * Arvaa pii: 3 
@@ -263,6 +264,7 @@ TEHTÄVÄ 2
 * Arvaa pii: 3 
 * Väärin!
 
+## Tehtävä 5
 * Kirjoita funktio arvo(oppilaat, koko), joka saa parametrikseen listan oppilaiden nimistä ja halutun ryhmäkoon. Funktio arpoo oppilaista halutun koon kokoisen ryhmän ja palauttaa sen uutena listana. Huomaa, että ryhmässä ei voi olla samaa oppilasta kahdesti. Jos annettu koko on suurempi kuin annettujen oppilaiden määrä, funktio palauttaa tyhjän listan. 
 * oppilaat = ["Mikko", "Heidi", "Erno", "Marika", "Petra"] 
 * ryhma = arvo(oppilaat, 3) 
