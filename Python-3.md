@@ -272,6 +272,15 @@ TEHTÄVÄ 2
 * nimet = ["Henri"] 
 * print(arvo(nimet, 3)) # tulostaa [] 
 
+# TEHTÄVÄ 6 
+* Kirjoita ohjelma, joka pyytää käyttäjää syöttämään oman lottorivinsä (eli seitsemän lukua väliltä 1-39, ei samoja lukuja). Tämän jälkeen ohjelma kysyy, kuinka monta lottoriviä arvotaan, ja rivien arpomisen jälkeen tulostaa tiedon siitä, kuinka monessa rivissä käyttäjän omassa lottorivissä oli 4, 5, 6 tai 7 numeroa oikein.
+* Anna lottorivi: 1,2,3,4,5,6,7 
+* Kuinka monta riviä arvotaan: 1000 
+* 12 kertaa neljä oikein 
+* 1 kertaa viisi oikein 
+* 0 kertaa kuusi oikein 
+* 0 kertaa seitsemän oikein
+
 
 
 
