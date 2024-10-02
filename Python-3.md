@@ -240,6 +240,12 @@ TEHTÄVÄ 1
 * >>> print(mjono2)
 * MOI KAIKKI!
 
+TEHTÄVÄ 2
+* Kirjoita funktio monista(mjono, maara), joka saa parametrikseen merkkijonon ja kokonaisluvun ja palauttaa uuden merkkijonon, johon on monistettu parametrina annettua merkkijonoa niin monta kertaa peräkkäin kuin mitä parametrina saatu määrä on.
+* m = monista("moi", 3)
+* print(m) # tulostaa moimoimoi
+
+
 
 
 
