@@ -263,6 +263,13 @@ TEHTÄVÄ 2
 * Arvaa pii: 3 
 * Väärin!
 
+* Kirjoita funktio arvo(oppilaat, koko), joka saa parametrikseen listan oppilaiden nimistä ja halutun ryhmäkoon. Funktio arpoo oppilaista halutun koon kokoisen ryhmän ja palauttaa sen uutena listana. Huomaa, että ryhmässä ei voi olla samaa oppilasta kahdesti. Jos annettu koko on suurempi kuin annettujen oppilaiden määrä, funktio palauttaa tyhjän listan. 
+* oppilaat = ["Mikko", "Heidi", "Erno", "Marika", "Petra"] 
+* ryhma = arvo(oppilaat, 3) 
+* print(ryhma) # tulostaa esim. ["Heidi", "Erno", "Petra"] 
+* nimet = ["Henri"] 
+* print(arvo(nimet, 3)) # tulostaa [] 
+
 
 
 
